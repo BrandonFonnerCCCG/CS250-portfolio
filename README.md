@@ -1,5 +1,18 @@
 # CS 250 Software Development Lifecycle
 
+## Assignments
+
+- [3-2 User Stories and Product Backlog](Module-03/3-2-User-Stories-and-Product-Backlog.xlsx)
+- [3-3 Developing Basic ListView Control](Module-03/3-3-Developing-Basic-ListView-Control.zip)
+- [3-4 Journal: Product Owner](Module-03/3-4-Journal-Product-Owner.pdf)
+- [4-2 Test Cases](Module-04/4-2-Test-Cases.xlsx)
+- [4-3 Journal: Tester](Module-04/4-3-Journal-Tester.docx)
+- [5-2 Product Application: Slideshow](Module-05/5-2-Product-Application-Slideshow.zip)
+- [5-3 Journal: Developer](Module-05/5-3-Journal-Developer.docx)
+- [7-1 Sprint Review and Retrospective](Module-07/7-1-Sprint-Review-and-Retrospective.docx)
+- [CS250 Agile Presentation](Additional/CS250-Agile-Presentation.pptx)
+- [CS230 Client-Server Architecture and GameAuth paper](Other-Course-CS230/Client-Server-Architecture-and-GameAuth.docx)
+
 ## How do I interpret user needs and implement them into a program? How does creating user stories help with this?
 
 I start by figuring out what the user is trying to accomplish. User stories help me take a broad request and turn it into something the team can build and test. For example, a traveler who wants to compare destinations needs enough information to make a choice. That gives me a better idea of what to put on the page and what to check when I test it.
